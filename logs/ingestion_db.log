@@ -1,0 +1,194 @@
+2025-09-19 20:32:35,776 - INFO = Ingesion Complete
+2025-09-19 20:32:35,777 - INFO = Total time Taken: 2.0233790079752603e-05 minutes
+2025-09-19 20:33:18,473 - INFO = Ingesion Complete
+2025-09-19 20:33:18,473 - INFO = Total time Taken: 7.867813110351562e-06 minutes
+2025-09-21 00:04:24,975 - INFO = creating vendor summary table
+2025-09-21 00:04:49,758 - INFO =    VendorNumber                   VendorName  Brand              Description  ...  TotalSalesDollars  TotalSalesPrice TotalExciseTax  FreightCost
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black  ...         5101919.51        672819.31      260999.20     68601.68
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka  ...         4819073.49        561512.37      294438.66    144929.24
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof  ...         4538120.60        461140.15      343854.07    123780.22
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum  ...         4475972.88        420050.01      368242.80    257032.07
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka  ...         4223107.62        545778.28      249587.83    257032.07
+
+[5 rows x 14 columns]
+2025-09-21 00:04:49,786 - INFO = Clearning data
+2025-09-21 00:14:18,471 - INFO = creating vendor summary table
+2025-09-21 00:15:20,735 - INFO =    VendorNumber                   VendorName  Brand              Description  ...  TotalSalesDollars  TotalSalesPrice TotalExciseTax  FreightCost
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black  ...         5101919.51        672819.31      260999.20     68601.68
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka  ...         4819073.49        561512.37      294438.66    144929.24
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof  ...         4538120.60        461140.15      343854.07    123780.22
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum  ...         4475972.88        420050.01      368242.80    257032.07
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka  ...         4223107.62        545778.28      249587.83    257032.07
+
+[5 rows x 14 columns]
+2025-09-21 00:15:20,780 - INFO = Clearning data
+2025-09-21 00:19:34,363 - INFO = creating vendor summary table
+2025-09-21 00:20:07,031 - INFO =    VendorNumber                   VendorName  Brand              Description  ...  TotalSalesDollars  TotalSalesPrice TotalExciseTax  FreightCost
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black  ...         5101919.51        672819.31      260999.20     68601.68
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka  ...         4819073.49        561512.37      294438.66    144929.24
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof  ...         4538120.60        461140.15      343854.07    123780.22
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum  ...         4475972.88        420050.01      368242.80    257032.07
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka  ...         4223107.62        545778.28      249587.83    257032.07
+
+[5 rows x 14 columns]
+2025-09-21 00:20:07,048 - INFO = Clearning data
+2025-09-21 00:20:07,062 - INFO =    VendorNumber                VendorName  Brand              Description  ...  GrossProfit  ProfitMargin  StockTurnover  SalesPurchaseRatio
+0          1128         BROWN-FORMAN CORP   1233  Jack Daniels No 7 Black  ...   1290667.91     33.864673       0.979108            1.338647
+1          4425     MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka  ...   1015032.27     26.682999       0.976890            1.266830
+2         17035         PERNOD RICARD USA   8068         Absolut 80 Proof  ...   1119816.92     32.759433       0.998575            1.327594
+3          3960  DIAGEO NORTH AMERICA INC   4261   Capt Morgan Spiced Rum  ...   1214774.94     37.249347       0.993703            1.372493
+4          3960  DIAGEO NORTH AMERICA INC   3545          Ketel One Vodka  ...   1199901.61     39.689707       0.983556            1.396897
+
+[5 rows x 18 columns]
+2025-09-21 00:20:07,077 - INFO = Ingesting data
+2025-09-21 00:23:21,509 - INFO = Ingesting begin_inventory.csv in db
+2025-09-21 00:23:23,514 - INFO = Ingesting end_inventory.csv in db
+2025-09-21 00:23:30,518 - INFO = Ingesting purchases.csv in db
+2025-09-21 00:24:08,578 - INFO = Ingesting purchase_prices.csv in db
+2025-09-21 00:24:28,197 - INFO = Ingesting sales.csv in db
+2025-09-21 00:46:02,141 - INFO = creating vendor summary table
+2025-09-21 00:47:06,657 - INFO =    VendorNumber                   VendorName  Brand              Description  ...  TotalSalesDollars  TotalSalesPrice TotalExciseTax  FreightCost
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black  ...         5101919.51        672819.31      260999.20     68601.68
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka  ...         4819073.49        561512.37      294438.66    144929.24
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof  ...         4538120.60        461140.15      343854.07    123780.22
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum  ...         4475972.88        420050.01      368242.80    257032.07
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka  ...         4223107.62        545778.28      249587.83    257032.07
+
+[5 rows x 14 columns]
+2025-09-21 00:47:06,686 - INFO = Clearning data
+2025-09-21 00:47:06,695 - INFO =    VendorNumber                VendorName  Brand              Description  ...  GrossProfit  ProfitMargin  StockTurnover  SalesPurchaseRatio
+0          1128         BROWN-FORMAN CORP   1233  Jack Daniels No 7 Black  ...   1290667.91     33.864673       0.979108            1.338647
+1          4425     MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka  ...   1015032.27     26.682999       0.976890            1.266830
+2         17035         PERNOD RICARD USA   8068         Absolut 80 Proof  ...   1119816.92     32.759433       0.998575            1.327594
+3          3960  DIAGEO NORTH AMERICA INC   4261   Capt Morgan Spiced Rum  ...   1214774.94     37.249347       0.993703            1.372493
+4          3960  DIAGEO NORTH AMERICA INC   3545          Ketel One Vodka  ...   1199901.61     39.689707       0.983556            1.396897
+
+[5 rows x 18 columns]
+2025-09-21 00:47:06,707 - INFO = Ingesting data
+2025-09-21 00:47:06,785 - INFO = Completed
+2025-09-21 00:51:22,423 - INFO = This is a test log
+2025-09-21 00:51:22,425 - INFO = creating vendor summary table
+2025-09-21 00:51:45,051 - INFO =    VendorNumber                   VendorName  Brand              Description  ...  TotalSalesDollars  TotalSalesPrice TotalExciseTax  FreightCost
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black  ...         5101919.51        672819.31      260999.20     68601.68
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka  ...         4819073.49        561512.37      294438.66    144929.24
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof  ...         4538120.60        461140.15      343854.07    123780.22
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum  ...         4475972.88        420050.01      368242.80    257032.07
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka  ...         4223107.62        545778.28      249587.83    257032.07
+
+[5 rows x 14 columns]
+2025-09-21 00:51:45,067 - INFO = Clearning data
+2025-09-21 00:51:45,078 - INFO =    VendorNumber                VendorName  Brand              Description  ...  GrossProfit  ProfitMargin  StockTurnover  SalesPurchaseRatio
+0          1128         BROWN-FORMAN CORP   1233  Jack Daniels No 7 Black  ...   1290667.91     33.864673       0.979108            1.338647
+1          4425     MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka  ...   1015032.27     26.682999       0.976890            1.266830
+2         17035         PERNOD RICARD USA   8068         Absolut 80 Proof  ...   1119816.92     32.759433       0.998575            1.327594
+3          3960  DIAGEO NORTH AMERICA INC   4261   Capt Morgan Spiced Rum  ...   1214774.94     37.249347       0.993703            1.372493
+4          3960  DIAGEO NORTH AMERICA INC   3545          Ketel One Vodka  ...   1199901.61     39.689707       0.983556            1.396897
+
+[5 rows x 18 columns]
+2025-09-21 00:51:45,090 - INFO = Ingesting data
+2025-09-21 00:51:45,173 - INFO = Completed
+2025-09-28 12:10:40,390 - INFO = Ingesting begin_inventory.csv in db
+2025-09-28 12:10:42,928 - INFO = Ingesting end_inventory.csv in db
+2025-09-28 12:10:50,261 - INFO = Ingesting purchases.csv in db
+2025-09-28 12:11:33,302 - INFO = Ingesting purchase_prices.csv in db
+2025-09-28 12:11:53,401 - INFO = Ingesting sales.csv in db
+2025-09-28 12:19:10,363 - ERROR = Exception terminating connection <sqlite3.Connection object at 0x0000024861310E50>
+Traceback (most recent call last):
+  File "D:\Data Analyst\Vendor data project\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2358, in _handle_dbapi_exception
+    raise exc_info[1].with_traceback(exc_info[2])
+  File "D:\Data Analyst\Vendor data project\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1936, in _exec_single_context
+    self.dialect.do_executemany(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor,
+        ^^^^^^^
+    ...<2 lines>...
+        context,
+        ^^^^^^^^
+    )
+    ^
+  File "D:\Data Analyst\Vendor data project\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 948, in do_executemany
+    cursor.executemany(statement, parameters)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Data Analyst\Vendor data project\.venv\Lib\site-packages\sqlalchemy\pool\base.py", line 372, in _close_connection
+    self._dialect.do_terminate(connection)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "D:\Data Analyst\Vendor data project\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 716, in do_terminate
+    def do_terminate(self, dbapi_connection):
+    
+KeyboardInterrupt
+2025-09-28 12:19:32,733 - INFO = This is a test log
+2025-09-28 12:19:32,739 - INFO = creating vendor summary table
+2025-09-28 12:19:41,234 - INFO =    VendorNumber                   VendorName  Brand              Description  PurchasePrice  ...  TotalSalesQuantity TotalSalesDollars  TotalSalesPrice  TotalExciseTax FreightCost
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black          26.27  ...                None              None             None            None    68601.68
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka          23.19  ...                None              None             None            None   144929.24
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof          18.24  ...                None              None             None            None   123780.22
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum          16.17  ...                None              None             None            None   257032.07
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka          21.89  ...                None              None             None            None   257032.07
+
+[5 rows x 14 columns]
+2025-09-28 12:19:41,259 - INFO = Clearning data
+2025-09-28 12:19:41,276 - INFO =    VendorNumber                VendorName  Brand              Description  PurchasePrice  ...  FreightCost  GrossProfit  ProfitMargin  StockTurnover  SalesPurchaseRatio
+0          1128         BROWN-FORMAN CORP   1233  Jack Daniels No 7 Black          26.27  ...     68601.68  -3811251.60          -inf            0.0                 0.0
+1          4425     MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka          23.19  ...    144929.24  -3804041.22          -inf            0.0                 0.0
+2         17035         PERNOD RICARD USA   8068         Absolut 80 Proof          18.24  ...    123780.22  -3418303.68          -inf            0.0                 0.0
+3          3960  DIAGEO NORTH AMERICA INC   4261   Capt Morgan Spiced Rum          16.17  ...    257032.07  -3261197.94          -inf            0.0                 0.0
+4          3960  DIAGEO NORTH AMERICA INC   3545          Ketel One Vodka          21.89  ...    257032.07  -3023206.01          -inf            0.0                 0.0
+
+[5 rows x 18 columns]
+2025-09-28 12:19:41,306 - INFO = Ingesting data
+2025-09-28 12:19:41,424 - INFO = Completed
+2025-09-28 12:20:28,708 - INFO = This is a test log
+2025-09-28 12:20:28,712 - INFO = creating vendor summary table
+2025-09-28 12:20:35,538 - INFO =    VendorNumber                   VendorName  Brand              Description  PurchasePrice  ...  TotalSalesQuantity TotalSalesDollars  TotalSalesPrice  TotalExciseTax FreightCost
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black          26.27  ...                None              None             None            None    68601.68
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka          23.19  ...                None              None             None            None   144929.24
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof          18.24  ...                None              None             None            None   123780.22
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum          16.17  ...                None              None             None            None   257032.07
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka          21.89  ...                None              None             None            None   257032.07
+
+[5 rows x 14 columns]
+2025-09-28 12:20:35,551 - INFO = Clearning data
+2025-09-28 12:20:35,568 - INFO =    VendorNumber                VendorName  Brand              Description  PurchasePrice  ...  FreightCost  GrossProfit  ProfitMargin  StockTurnover  SalesPurchaseRatio
+0          1128         BROWN-FORMAN CORP   1233  Jack Daniels No 7 Black          26.27  ...     68601.68  -3811251.60          -inf            0.0                 0.0
+1          4425     MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka          23.19  ...    144929.24  -3804041.22          -inf            0.0                 0.0
+2         17035         PERNOD RICARD USA   8068         Absolut 80 Proof          18.24  ...    123780.22  -3418303.68          -inf            0.0                 0.0
+3          3960  DIAGEO NORTH AMERICA INC   4261   Capt Morgan Spiced Rum          16.17  ...    257032.07  -3261197.94          -inf            0.0                 0.0
+4          3960  DIAGEO NORTH AMERICA INC   3545          Ketel One Vodka          21.89  ...    257032.07  -3023206.01          -inf            0.0                 0.0
+
+[5 rows x 18 columns]
+2025-09-28 12:20:35,592 - INFO = Ingesting data
+2025-09-28 12:20:35,652 - INFO = Completed
+2025-10-03 23:21:11,417 - INFO = Ingesting begin_inventory.csv in db
+2025-10-03 23:21:13,214 - INFO = Ingesting end_inventory.csv in db
+2025-10-03 23:21:19,705 - INFO = Ingesting purchases.csv in db
+2025-10-03 23:21:56,429 - INFO = Ingesting purchase_prices.csv in db
+2025-10-03 23:22:15,535 - INFO = Ingesting sales.csv in db
+2025-10-03 23:30:31,549 - INFO = Ingesting vendor_invoice.csv in db
+2025-10-03 23:30:31,714 - INFO = Ingesion Complete
+2025-10-03 23:30:31,715 - INFO = Total time Taken: 9.3431547721227 minutes
+2025-10-03 23:38:10,226 - INFO = This is a test log
+2025-10-03 23:38:10,229 - INFO = creating vendor summary table
+2025-10-03 23:38:32,425 - INFO =    VendorNumber                   VendorName  Brand              Description  ...  TotalSalesDollars  TotalSalesPrice TotalExciseTax  FreightCost
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black  ...         5101919.51        672819.31      260999.20     68601.68
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka  ...         4819073.49        561512.37      294438.66    144929.24
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof  ...         4538120.60        461140.15      343854.07    123780.22
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum  ...         4475972.88        420050.01      368242.80    257032.07
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka  ...         4223107.62        545778.28      249587.83    257032.07
+
+[5 rows x 14 columns]
+2025-10-03 23:38:32,444 - INFO = Clearning data
+2025-10-03 23:38:32,453 - INFO =    VendorNumber                VendorName  Brand              Description  ...  GrossProfit  ProfitMargin  StockTurnover  SalesPurchaseRatio
+0          1128         BROWN-FORMAN CORP   1233  Jack Daniels No 7 Black  ...   1290667.91     25.297693       0.979108            1.338647
+1          4425     MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka  ...   1015032.27     21.062810       0.976890            1.266830
+2         17035         PERNOD RICARD USA   8068         Absolut 80 Proof  ...   1119816.92     24.675786       0.998575            1.327594
+3          3960  DIAGEO NORTH AMERICA INC   4261   Capt Morgan Spiced Rum  ...   1214774.94     27.139908       0.993703            1.372493
+4          3960  DIAGEO NORTH AMERICA INC   3545          Ketel One Vodka  ...   1199901.61     28.412764       0.983556            1.396897
+
+[5 rows x 18 columns]
+2025-10-03 23:38:32,464 - INFO = Ingesting data
+2025-10-03 23:38:32,545 - INFO = Completed
