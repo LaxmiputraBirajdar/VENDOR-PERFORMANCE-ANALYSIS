@@ -163,6 +163,9 @@ KeyboardInterrupt
 [5 rows x 18 columns]
 2025-09-28 12:20:35,592 - INFO = Ingesting data
 2025-09-28 12:20:35,652 - INFO = Completed
+
+
+
 2025-10-03 23:21:11,417 - INFO = Ingesting begin_inventory.csv in db
 2025-10-03 23:21:13,214 - INFO = Ingesting end_inventory.csv in db
 2025-10-03 23:21:19,705 - INFO = Ingesting purchases.csv in db

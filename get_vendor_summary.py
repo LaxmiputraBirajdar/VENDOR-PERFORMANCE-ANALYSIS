@@ -18,13 +18,13 @@ logging.basicConfig(
 )
 
 logging.info("This is a test log")
-print("Log created")
+print("Log created") #this print in Command line
 
 
 def create_vendor_summary(conn):
-    #This function will merge the diff tables toget the overall vendor summary and adding new columns int ehresulted data
+    #This function will merge the diff tables toget the overall vendor summary and adding new columns int the resulted data
     vendor_sales_summary = pd.read_sql_query("""
-WITH FreightSummary AS (
+WITH FreightSummary AS (            #CTE - Common Table Expression      
     SELECT
         VendorNumber,
         SUM(Freight) AS FreightCost
